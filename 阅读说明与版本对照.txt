@@ -1,0 +1,170 @@
+司徒雷登  ·  燕园内外
+阅读说明与版本对照
+
+直接打开《司徒雷登·燕园内外.html》，图谱、地区故事、生平时间线、全文和九份外交档案都内置在 HTML 中，单独复制该文件即可离线浏览。点击人物或地名可预览相关文章，用下拉框切换原段。选择“阅读全文”会打开所在章节并标出对应段落，再按“返回”即可回到原处。外部链接需联网。
+
+地区故事线汇集 29 个地点、59 则故事。点击地名或切换同地故事，可在不同年份之间跳转。地点按城市及地区近似标示，北京包括历史上的北平。图中连线表示部分行程的先后，不代表实际道路或精确航线。1949 年没有成行的北平之访列在南京，2008 年归葬杭州为身后补记。
+底图取自 Natural Earth 1:50m 陆地和河流数据，未绘行政边界。
+https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/
+https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-rivers-lake-centerlines/
+
+资料包另附可放大的 SVG 全景图和 PNG 图片。
+
+文本范围
+原指定书目为九九藏书《在华五十年》，署名李晶译，含译者序和十五章。原站验证限制整本下载。已核对其目录及各章可检索段落，未将乱序、重复的检索内容拼成原书。
+本地保存的是《当代人物》2021 年 1 月 21 日所载周惠民译本。维一的卷首文字说明了译稿的公开缘起。第五篇末尾注明曾于 2010 年 8 月 24 日至 29 日在《华夏快递》连载。网页五篇均已收入。两版的译名、措辞、序文与可能的删节不同。本地没有李晶的译者序，未将任何李译段落混入周译正文。
+
+文本处理
+依据五篇网页的正文区和原有换行分段，目录与十五个章标题逐项核对。合订本重排目录，省略装饰分隔、第二章末的“窗体底端”和重复的第十四章标题，把该标题的页码移到紧接的段首。保留连载的原页标、译注、异体字、旧译名、疑似错字及原有日期分歧。页标偶有跳号，未对照纸本逐字校订。分篇文本在文末附原始网址。
+全书 19 个单元包括维一导言、马歇尔序言、胡适引言、作者前言和十五章。§ 序号按电子版各篇标题后首段为 1 计，便于定位。读图时应区分当事人回忆、他人引言、同时期电文及身后资料。关系图精选 32 位关联人物，颜色按叙事中的主要身份分组，连线不代表赞同或关系强度。
+
+两版对照
+原目录　https://www.99csw.com/book/11074/index.htm
+
+译者序   →   无一一对应项，周译连载另有上述四篇卷首文字
+https://www.99csw.com/book/11074/399061.htm
+
+第一章 家世溯源   →   第一章　家世和早年
+https://www.99csw.com/book/11074/399062.htm
+
+第二章 大学和神学院时期   →   第二章　大学和神学院
+https://www.99csw.com/book/11074/399063.htm
+
+第三章 中国，我又来了   →   第三章　回到中国
+https://www.99csw.com/book/11074/399064.htm
+
+第四章 创建燕京大学   →   第四章　燕京大学——实现一个理想
+https://www.99csw.com/book/11074/399065.htm
+
+第五章 在燕京大学经历的种种   →   第五章　在燕京大学时个人的感受
+https://www.99csw.com/book/11074/399066.htm
+
+第六章 中国各阶层的人物   →   第六章　中国形形色色的人物
+https://www.99csw.com/book/11074/399067.htm
+
+第七章 日本占领和孤岛上的自由   →   第七章　日本的占领和自由的孤岛
+https://www.99csw.com/book/11074/399068.htm
+
+第八章 遭受监禁和重获自由   →   第八章　监禁和释放
+https://www.99csw.com/book/11074/399069.htm
+
+第九章 成为外交界一员   →   第九章　召入外交界
+https://www.99csw.com/book/11074/399070.htm
+
+第十章 没有结果的努力   →   第十章　未能实现的梦想
+https://www.99csw.com/book/11074/399071.htm
+
+第十一章 不断加深的困惑   →   第十一章　更加困惑
+https://www.99csw.com/book/11074/399072.htm
+
+第十二章 在竹幕之下   →   第十二章　处在竹幕里面
+https://www.99csw.com/book/11074/399073.htm
+
+第十三章 重返华盛顿   →   第十三章　去华盛顿，在华盛顿
+https://www.99csw.com/book/11074/399074.htm
+
+第十四章 退休后的思索   →   第十四章　退休中的深思
+https://www.99csw.com/book/11074/399075.htm
+
+第十五章 中美关系将何去何从   →   第十五章　美国和中国：“现在采取什么策略？”
+https://www.99csw.com/book/11074/399076.htm
+
+周惠民译本 · 连载原址
+https://56cunpeople.wordpress.com/2021/01/
+
+卷1　卷首四篇、第一至二章
+https://56cunpeople.wordpress.com/2021/01/21/%e5%8f%b8%e5%be%92%e9%9b%b7%e7%99%bb%e5%9c%a8%e5%8d%8e%e4%ba%94%e5%8d%81%e5%b9%b4%ef%bc%88%e4%b8%80%ef%bc%89%e9%a9%ac%e6%ad%87%e5%b0%94%e5%ba%8f%ef%bc%8c%e8%83%a1%e9%80%82%e5%bc%95%e8%a8%80%ef%bc%8c/
+
+卷2　第三至六章
+https://56cunpeople.wordpress.com/2021/01/21/%e5%8f%b8%e5%be%92%e9%9b%b7%e7%99%bb%e5%9c%a8%e5%8d%8e%e4%ba%94%e5%8d%81%e5%b9%b4%ef%bc%88%e4%ba%8c%ef%bc%893-6%e7%ab%a0%ef%bc%8c%e5%9b%9e%e5%88%b0%e4%b8%ad%e5%9b%bd%e5%88%9b%e5%8a%9e%e7%87%95/
+
+卷3　第七至八章
+https://56cunpeople.wordpress.com/2021/01/21/%e5%8f%b8%e5%be%92%e9%9b%b7%e7%99%bb%e5%9c%a8%e5%8d%8e%e4%ba%94%e5%8d%81%e5%b9%b4%ef%bc%88%e4%b8%89%ef%bc%897%ef%bc%8c8%e7%ab%a0%ef%bc%88%e6%97%a5%e6%9c%ac%e4%be%b5%e5%8d%8e%e5%88%b0%e8%a2%ab%e7%9b%91/
+
+卷4　第九至十二章
+https://56cunpeople.wordpress.com/2021/01/21/%e5%8f%b8%e5%be%92%e9%9b%b7%e7%99%bb%e5%9c%a8%e5%8d%8e%e4%ba%94%e5%8d%81%e5%b9%b4%ef%bc%88%e5%9b%9b%ef%bc%899101112%e7%ab%a0%e5%8f%ac%e5%85%a5%e5%a4%96%e4%ba%a4%e7%95%8c%e4%b8%8e%e6%9c%aa%e8%83%bd/
+
+卷5　第十三至十五章
+https://56cunpeople.wordpress.com/2021/01/21/%e5%8f%b8%e5%be%92%e9%9b%b7%e7%99%bb%e5%9c%a8%e5%8d%8e%e4%ba%94%e5%8d%81%e5%b9%b4%ef%bc%88%e4%ba%94%ef%bc%89131415%e7%ab%a0%e5%9b%9e%e5%88%b0%e5%8d%8e%e7%9b%9b%e9%a1%bf%e4%b8%8e%e4%b8%aa%e4%ba%ba/
+
+核对记录
+① 返杭采用第三章自述的 1904 年 12 月底。个别生平资料把抵华和正式开展工作合记为 1905 年。
+② 译者序把哈佛燕京学社的时间写作 1927 年。以学社自述的正式创立时间 1928 年为准。
+③ 艾琳去世日期在周译第五章及北大校史报道中相差一天，故事线只写到 1926 年 6 月。
+④ 燕大院系调整与北大迁入燕园据北大校史记为 1952 年。与第四章回顾所用年份有出入。
+⑤ 1949 年 6 月的北上意向取自同时期电报。1945 年重庆致意与 1949 年北平未成行是两件事。离宁以 8 月 2 日交卸电报为准。1952 年底辞呈生效见第十三章。
+⑥ 1962 年逝世和 2008 年归葬由外部资料补记，超出回忆录的时间范围。
+
+校史、传记与照片
+《华人基督教史人物辞典》· 司徒雷登传
+https://www.bdcconline.net/en/stories/john-leighton-stuart
+
+北京大学新闻网 · 傅履仁口述家族往事
+https://news.pku.edu.cn/info/3021/141141.htm
+
+北京大学 · 燕园历史沿革
+https://zys.pku.edu.cn/web_zys/htmlsub/h30.html
+
+北大新闻网 · 真实的司徒雷登
+https://oldnews.pku.edu.cn/bdrw/137-113194.htm
+
+哈佛燕京学社 · 学社史
+https://www.harvard-yenching.org/history-of-the-harvard-yenching-institute/
+
+美国国务院历史办公室 · 任职记录
+https://history.state.gov/departmenthistory/people/stuart-john-leighton
+
+中国外交部 · 1949 年 8 月 18 日
+https://www.mfa.gov.cn/web/ziliao_674904/historytoday_674971/200308/t20030818_9284623.shtml
+
+北京大学校史馆 · 1952 年迁校
+https://www.xsg.pku.edu.cn/details/1580.html
+
+马歇尔基金会图书馆 · 英文初版书目
+https://library.marshallfoundation.org/portal/Default/en-US/RecordView/Index/20408
+
+杭州网 · 司徒雷登生平
+https://ywhz.hangzhou.com.cn/hzgs/content/content_6219800.htm
+
+中国新闻网 · 司徒雷登归葬始末
+https://www.chinanews.com/cul/news/2008/12-12/1484466.shtml
+
+中国新闻网 · 傅家与司徒雷登
+https://www.chinanews.com/hb/news/2010/05-20/2295129.shtml
+
+维一 · 周惠民译稿的公开缘起
+https://www.chinesepen.org/blog/archives/167891
+
+豆瓣阅读 · 李晶译本书目
+https://read.douban.com/ebook/32239744/
+
+1948 年国民大会上的司徒雷登 · 摄影者不详，维基共享资源
+https://commons.wikimedia.org/wiki/File:John_Leighton_Stuart1948.jpg
+
+外交档案 · 美国国务院历史办公室
+37　1946-08-22　宁海路会谈
+https://history.state.gov/historicaldocuments/frus1946v10/d37
+
+109　1946-09-23　马歇尔报告调停进度
+https://history.state.gov/historicaldocuments/frus1946v10/d109
+
+900　1949-06-08　黄华询问归期
+https://history.state.gov/historicaldocuments/frus1949v08/d900
+
+913　1949-06-30　未成行的燕京之访
+https://history.state.gov/historicaldocuments/frus1949v08/d913
+
+918　1949-07-06　拟定离境时间
+https://history.state.gov/historicaldocuments/frus1949v08/d918
+
+938　1949-07-18　留宁的代价
+https://history.state.gov/historicaldocuments/frus1949v08/d938
+
+955　1949-07-26　与黄华长谈
+https://history.state.gov/historicaldocuments/frus1949v08/d955
+
+961　1949-07-29　最后的交涉
+https://history.state.gov/historicaldocuments/frus1949v08/d961
+
+969　1949-08-02　离开南京
+https://history.state.gov/historicaldocuments/frus1949v08/d969
